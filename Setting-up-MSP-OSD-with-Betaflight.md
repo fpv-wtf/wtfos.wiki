@@ -6,19 +6,18 @@
 1. Plug in goggles to USB, power on
 2. Navigate to https://testing.fpv.wtf
     - Click Root, follow prompts.
-     
-4. Navigate to https://testing.fpv.wtf
     - Run install wftos, follow prompts.
     - Install packages
         - MSP OSD
-
-5. Plug in air unit/lite to USB, power on
-6. Navigate to https://testing.fpv.wtf
+2. Turn off Custom OSD in DJI menus to avoid duplicate elements
+     
+3. Plug in air unit/lite to USB, power on
+4. Navigate to https://testing.fpv.wtf
     - Run install wftos
     - Install Packages
         - MSP OSD
 
-7. Plug FC into usb, check that OSD is configured in BF:
+5. Plug FC into usb, check that OSD is configured in BF:
     - https://github.com/bri3d/msp-osd#flight-controller-setup
     - TLDR: 
         - Configure the following in BF CLI:
@@ -26,12 +25,12 @@
             - set displayport_msp_serial = <ConfiguratorUART - 1>
     - Set up your OSD in betaflight, just like you would do for analog.
 
-8. Confirm that everything is working:
+6. Confirm that everything is working:
     1. Turn on goggles (without them being plugged in via USB)
     2. Turn on air unit (as always, make sure it has a fan blowing over it while on the bench or it will eventually overheat.)
     3. In a moment, the betaflight OSD should appear.
 
-9. Repeat steps 5-8 for all air units/flight controllers with which you want to use MSP-OSD.
+7. Repeat steps 5-8 for all air units/flight controllers with which you want to use MSP-OSD.
 
 
 ### Troubleshooting 
