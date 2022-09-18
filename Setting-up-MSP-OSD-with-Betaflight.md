@@ -23,6 +23,7 @@
         - Configure the following in BF CLI:
             - set osd_displayport_device = MSP
             - set displayport_msp_serial = <ConfiguratorUART - 1>
+            - if your MSP UART is 1 you would set 0 here, if it is 2, you would set 1 here, etc.
     - Set up your OSD in betaflight, just like you would do for analog.
 
 6. Confirm that everything is working:
