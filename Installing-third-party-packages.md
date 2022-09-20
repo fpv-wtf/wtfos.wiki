@@ -14,3 +14,4 @@ export http_proxy="http://127.0.0.1:8089"
 wget http://github.com/$USER/$PROJECT/releases/download/$VERSION/$NAME.ipk
 opkg install $NAME.ipk
 ```
+Note that the protocol **must** be http, not https. The configurator will actually download the package over https, this is required for working with opkg.
