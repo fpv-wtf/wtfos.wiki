@@ -1,5 +1,10 @@
 This page will have instructions for cool things to do with your DJI gear.
 
+## Resizing the adb text window
+```
+busybox resize
+```
+
 ## Editing files on the device
 Once connected to goggles or airunit via `adb`, you have busybox to your disposal. Unfortunately most of the functions are not symlinked, but it is easy to do so yourself:
 
