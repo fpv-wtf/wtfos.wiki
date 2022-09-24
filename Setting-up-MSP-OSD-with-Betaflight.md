@@ -34,6 +34,8 @@
 
 7. Repeat steps 5-8 for all air units/flight controllers with which you want to use MSP-OSD.
 
+### Ardupilot and iNav fonts
+You can find Ardupilot and iNav fonts compiled by SNEAKY_FPV [here](https://drive.google.com/drive/folders/1buxrXqhU46AxE3fwaFDsMb97IiGLVa95).
 
 ### Troubleshooting 
 [See here](https://github.com/fpv-wtf/margerine/wiki/Troubleshooting)
