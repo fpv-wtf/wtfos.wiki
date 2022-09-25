@@ -1,5 +1,33 @@
 This page will have instructions for cool things to do with your DJI gear.
 
+## Flashing firmware on rooted devices via adb
+Obtain the appropriate Android firmware package file (extracted from DDD packages via dji-firmware-tools). Make sure you are able to connect to your device via `adb`.
+
+On the host PC:
+```
+adb push path/to/fw/file.bin /cache/ota.zip
+adb shell
+```
+If on Air Side or V1 Goggles, skip on V2 Goggles:
+```
+while mount | grep -q '/proc/cmdline' -q; do
+    echo "removing cmdline bindmount"
+    umount /proc/cmdline
+    sleep 1
+done
+```
+Now run this to flash the first slot and reboot:
+```
+update_engine --update_package=/cache/ota.zip
+reboot
+```
+Wait for the Goggles to reboot. You may need to re-root regain adb access. Now repeat, to flash the second slot and reboot:
+```
+update_engine --update_package=/cache/ota.zip
+reboot
+```
+Your device should now be on the intended version.
+
 ## Resizing the adb text window
 ```
 busybox resize
