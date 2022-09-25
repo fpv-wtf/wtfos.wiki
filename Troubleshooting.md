@@ -1,3 +1,14 @@
+## Switching between DIY and DJI FPV Drone modes from the CLI
+Sometimes you need to switch modes on the V2 goggles and may not able to do so through the menus for one reason or another.
+
+To switch to DIY Mode:
+```unrd product_type wm150_gls
+reboot```
+
+To switch to DJI FPV Drone mode:
+```unrd product_type wm170_gls
+reboot```
+
 ## wtfos install stuck in a loop
 
 This can happen because wtfos was installed in firmware slot_2 but your device reset to slot_1 due to a low battery issue or some other related problem. In such a situation wtfos fails to re-install properly into slot_1 because part of it is already installed and visible in /blackbox/wtfos.
