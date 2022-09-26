@@ -4,7 +4,7 @@
 
 ### Steps
 1. Plug in goggles to USB, power on
-2. Navigate to https://testing.fpv.wtf
+2. Navigate to https://fpv.wtf
     - Click Root, follow prompts.
     - Run install wftos, follow prompts.
     - Install packages
@@ -12,7 +12,7 @@
 2. Turn off Custom OSD in DJI menus to avoid duplicate elements
      
 3. Plug in air unit/lite to USB, power on
-4. Navigate to https://testing.fpv.wtf
+4. Navigate to https://fpv.wtf
     - Run install wftos
     - Install Packages
         - MSP OSD
