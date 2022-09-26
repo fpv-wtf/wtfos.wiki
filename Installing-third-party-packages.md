@@ -9,7 +9,7 @@ Installing 3rd party packages that are not in the [official repository](https://
 The procedure is the same for any **ipk** package you want to use, download and install:
 
 ```
-cd /blackbox
+cd /tmp
 export http_proxy="http://127.0.0.1:8089"
 wget http://github.com/$USER/$PROJECT/releases/download/$VERSION/$NAME.ipk
 opkg install $NAME.ipk
