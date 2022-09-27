@@ -4,7 +4,7 @@ The firmware situation on the V2 Goggles is quite complicated, the following is 
 
 The V2 Goggles have 2 separate lines of firmware packages, depending on which mode you are in **when you are flashing**. If you are in DJI Digital FPV System mode a.k.a. **DIY mode** a.k.a. Air Unit/Caddx Vista mode then your device identifies as gp150 and gets gp150 firmware packages. If your device is in DJI FPV Drone mode then your device identifies as gl170 and gets the gl170 firmware packages.
 
-If you bought your Goggles separately, they will come in DIY mode, which can as of writing just be activated with DJI FPV Assistant 2 and flashed to the latest DIY mode firmware 0606. If you bought the FPV Combo kit and need to get things activated [see here](https://github.com/fpv-wtf/margerine/wiki/Activating-the-DJI-FPV-Combo).
+If you bought your Goggles separately, they will come in DIY mode, which can as of writing just be activated with DJI FPV Assistant 2 and flashed to the latest DIY mode firmware 0606. If you bought the FPV Combo kit and need to get things activated [see here](https://github.com/fpv-wtf/wtfos/wiki/Activating-the-DJI-FPV-Combo).
 
 Both the gp150 and gl170 firmware packages include and update **BOTH** modes, they are **NOT flashed independently**. In other words, when you update in DIY mode, Drone mode is also updated and vice versa. Which actual version of which software you get depends on what was included in that package and is not immediately obvious, more on that below.
 
