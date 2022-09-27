@@ -2,12 +2,16 @@
 Sometimes you need to switch modes on the V2 goggles and may not able to do so through the menus for one reason or another.
 
 To switch to DIY Mode:
-```unrd product_type wm150_gls
-reboot```
+```
+unrd product_type wm150_gls
+reboot
+```
 
 To switch to DJI FPV Drone mode:
-```unrd product_type wm170_gls
-reboot```
+```
+unrd product_type wm170_gls
+reboot
+```
 
 ## wtfos install stuck in a loop
 
@@ -72,11 +76,11 @@ There's an (unknown) issue that writes OSD stream data into gui translation file
 To disable this behavior, edit `/system/gui/etc/diskorc.xml` (eg with vi) and change
 
 ```
-<parameter name="addtranslations" value="true"         />
+<parameter name="addtranslations" value="true" />
 ```
 to
 ```
-<parameter name="addtranslations" value="false"         />
+<parameter name="addtranslations" value="false" />
 ```
 
 Use the following to restore the original files: 
