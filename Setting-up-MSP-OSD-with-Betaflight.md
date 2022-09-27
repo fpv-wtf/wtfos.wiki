@@ -18,7 +18,7 @@
         - MSP OSD
 
 5. Plug FC into usb, check that OSD is configured in BF:
-    - https://github.com/bri3d/msp-osd#flight-controller-setup
+    - https://github.com/fpv-wtf/msp-osd#flight-controller-setup
     - TLDR: 
         - Configure the following in BF CLI:
             - `set osd_displayport_device = MSP`
