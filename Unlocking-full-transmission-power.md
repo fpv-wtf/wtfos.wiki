@@ -1,5 +1,10 @@
 ### Enable 700mW or 1200mW output power for the DJI FPV System
 
+#### The Quick way
+Install the `fcc-unlock` package to your Airunits and Goggles either by using the configurator, or by downloading the ipk from [[here]](https://github.com/d3vl/wtfos-auto-naco) and following [[these]](https://github.com/fpv-wtf/wtfos/wiki/Installing-third-party-packages#installation) instructions to install.
+
+#### The Manual Way
+
 These instructions **do not** require rooting and are here only for reference purposes. The increased power output only applies when using an Air Unit or Vista, **not** for the DJI FPV drone. 
 
 <img align="right" width="300" alt="Air Unit/Vista drive root" src="https://user-images.githubusercontent.com/457157/171968427-93c77019-1bad-49ac-ae93-64050b6daf8e.png">
