@@ -9,10 +9,19 @@ busybox devmem 0x10C6E3CA 8
 ```
 
 ## Check if in AV-IN mode
-### 0x10e2af14
+### 0x10E2AF14
 ⚠️ Goggles Only
 
 ```bash
-busybox devmem 0x10e2af14 8
+busybox devmem 0x10E2AF14 8
 # -> (false) 0x00, 0x01 (true)
+```
+
+## Disable AV-IN resizing
+### 0xFFFC10FB
+⚠️ Goggles Only
+
+When using AV-IN, if the goggles lose sync in PAL, the ADV CSI output resizes. This disables the Goggles trying to Autodetect the input size.
+```
+busybox devmem 0xfffc10fb 8 0x00
 ```
