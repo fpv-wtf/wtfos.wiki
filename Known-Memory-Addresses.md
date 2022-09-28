@@ -84,3 +84,21 @@ More information can be found on the Datasheet. See page 70 onward for values
 
 A complete solution using the above code can be found [[here]](https://github.com/D3VL/wtfos-avin-mods)
 </details>
+
+## Goggle Pairing ID
+### 0x0B52A004
+
+Get the unique Pairing ID of your goggles 
+```bash
+busybox devmem 0x0B52A004 32
+# -> 0x11223344
+```
+
+## Airunit Pairing ID
+### 0x0B52A00C 
+
+Get the unique Pairing ID of the connected Airunit
+```bash
+busybox devmem 0x0B52A00C 32
+# -> 0x11223344
+```
