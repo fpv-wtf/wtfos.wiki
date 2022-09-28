@@ -33,6 +33,12 @@ Your device should now be on the intended version.
 busybox resize
 ```
 
+## Binding without using the button
+If you've got an Air unit or goggles with a busted bind button, you can use this command to enter bind mode
+```
+modem_info.sh auto
+```
+
 ## Editing files on the device
 Once connected to goggles or airunit via `adb`, you have busybox to your disposal. Unfortunately most of the functions are not symlinked, but it is easy to do so yourself:
 
