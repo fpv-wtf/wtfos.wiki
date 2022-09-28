@@ -48,7 +48,6 @@ found_end_of_table=0
 while [ $found_end_of_table -eq 0 ]; do
     if [ $(busybox devmem $memloc_map 8) == "0x00" ]; then
         found_end_of_table=1
-        echo "[avin-mods] found end of table at $memloc_map";
     else
         memloc_map=$(($memloc_map + 12))
         memloc_address=$(($memloc_address + 12))
@@ -82,4 +81,6 @@ writeToRegister $map_main 0xC0 0x00
 More information can be found on the Datasheet. See page 70 onward for values 
 
 [ADV7280.pdf](https://github.com/fpv-wtf/margerine/files/8549104/ADV7280_7281_7282_7283_UG-637.pdf)
+
+A complete solution using the above code can be found [[here]](https://github.com/D3VL/wtfos-avin-mods)
 </details>
