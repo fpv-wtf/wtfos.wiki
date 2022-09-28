@@ -31,52 +31,55 @@ busybox devmem 0xfffc10fb 8 0x00
 ⚠️ Goggles Only
 
 You can write to the I2C register of the Analog In ADV7280, there's a 3 byte 0 terminated table at address 0x1020F428, you first need to enumerate over all the current values until you hit a 0x00, you can append values from there
-<details>
-  <summary>Code Example</summary>
+<details><summary>Code Example</summary>
+
+
 ```bash
+memloc_map=270595112 # 0x1020f428
+memloc_address=270595116 # 0x1020f42c
+memloc_value=270595120 # 0x1020f430
 
-    memloc_map=270595112 # 0x1020f428
-    memloc_address=270595116 # 0x1020f42c
-    memloc_value=270595120 # 0x1020f430
+map_main=0x21
+map_vpp=0x42
+map_csi=0x44
 
-    map_main=0x21
-    map_vpp=0x42
-    map_csi=0x44
+found_end_of_table=0
 
-    found_end_of_table=0
+while [ $found_end_of_table -eq 0 ]; do
+    if [ $(busybox devmem $memloc_map 8) == "0x00" ]; then
+        found_end_of_table=1
+        echo "[avin-mods] found end of table at $memloc_map";
+    else
+        memloc_map=$(($memloc_map + 12))
+        memloc_address=$(($memloc_address + 12))
+        memloc_value=$(($memloc_value + 12))
+    fi
+done
 
-    while [ $found_end_of_table -eq 0 ]; do
-        if [ $(busybox devmem $memloc_map 8) == "0x00" ]; then
-            found_end_of_table=1
-            echo "[avin-mods] found end of table at $memloc_map";
-        else
-            memloc_map=$(($memloc_map + 12))
-            memloc_address=$(($memloc_address + 12))
-            memloc_value=$(($memloc_value + 12))
-        fi
-    done
+function writeToRegister {
+    map=$1
+    address=$2
+    value=$3
 
-    function writeToRegister {
-        map=$1
-        address=$2
-        value=$3
+    busybox devmem $memloc_map 8 $map && 
+    busybox devmem $memloc_address 8 $address && 
+    busybox devmem $memloc_value 8 $value
 
-        busybox devmem $memloc_map 8 $map && 
-        busybox devmem $memloc_address 8 $address && 
-        busybox devmem $memloc_value 8 $value
-
-        # if the write was successful, and we're not at the end of the table, move the pointers
-        if [ $map != "0x00" ]; then
-            memloc_map=$(($memloc_map + 12))
-            memloc_address=$(($memloc_address + 12))
-            memloc_value=$(($memloc_value + 12))
-        fi
-    }
+    # if the write was successful, and we're not at the end of the table, move the pointers
+    if [ $map != "0x00" ]; then
+        memloc_map=$(($memloc_map + 12))
+        memloc_address=$(($memloc_address + 12))
+        memloc_value=$(($memloc_value + 12))
+    fi
+}
 ```
 
 Once the end of the table has been found you can use the function `writeToRegister` to append values to the table
 ```bash
-    writeToRegister 0x21 0xC0 0x00
+writeToRegister $map_main 0xC0 0x00
 ```
 
+More information can be found on the Datasheet. See page 70 onward for values 
+
+[ADV7280.pdf](https://github.com/fpv-wtf/margerine/files/8549104/ADV7280_7281_7282_7283_UG-637.pdf)
 </details>
