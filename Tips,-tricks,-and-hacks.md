@@ -241,4 +241,15 @@ Convert the bits to HEX: eg 00110100 -> 0x34
   
 [ADV7280_7281_7282_7283_UG-637.pdf](https://github.com/fpv-wtf/margerine/files/8549104/ADV7280_7281_7282_7283_UG-637.pdf)
 
+## Adjusting the Goggle Displays brightness
+Each display is on it's own i2c bus at address 0x34, the left being on bus 2, the right on bus 1
+You can adjust the brightness by writing a value between 0x00 (0) and 0xFF (255) to the register 0x01
+```bash
+# Turn off displays (0 brightness)
+test_i2c 1 w 0x34 0x01 0x00
+test_i2c 2 w 0x34 0x01 0x00
 
+# Set displays to 100% brightness
+test_i2c 1 w 0x34 0x01 0xFF
+test_i2c 2 w 0x34 0x01 0xFF
+```
