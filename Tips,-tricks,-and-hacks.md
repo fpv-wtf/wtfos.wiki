@@ -257,7 +257,7 @@ test_i2c 2 w 0x34 0x01 0xFF
 ## Disconnect the SD card from the computer
 When you connect the device to your pc, the SD card is unmounted from the filesystem and forwarded to the computer. You can stop this from happening and allow the Airunit/Goggles to access the SD card while plugged into the PC.
 
-```
+```bash
 # Temporary method, until next plug into pc
 test_hal_storage -c "0 volume detach_pc"
 
