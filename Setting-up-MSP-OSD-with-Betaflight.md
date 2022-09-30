@@ -3,6 +3,7 @@
     - This will install the drivers so Windows knows how to interact with the devices when they are plugged in via USB. After running the installer, you don't need to actually run DJI Assistant unless you need to upgrade your firmware to the supported version.
 
 ### Steps
+0. Activate your devices with DJI FPV Assistant 2 if you haven't done so already.
 1. Plug in goggles to USB, power on
 2. Navigate to https://fpv.wtf
     - Click Root, follow prompts.
