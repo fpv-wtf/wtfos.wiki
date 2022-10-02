@@ -190,56 +190,8 @@ passwd
 ```
 
 ## AV-IN hacks
-There's a hacky way to write to the registers of the integrated analog chip(adv7280m) in the goggles. Makes it possible to write to any register from the datasheet and test various settings. The limitation is we can only modifiy one register at a time prior launching the AVIN function in the goggles. It's not permament and after a reboot or just by writing the default starting values to the memory addresses it restores the default behaviour.
 
-The three memory addresses that control the registers write are the following:
-* ```0x1020f428``` - register select. Default set to 0x21('!') to write to the main register. Other options are 'D'(csi_write) and 'B'(vpp_write) 
-* ```0x1020f42c``` - register address
-* ```0x1020f430``` - register value
-
-If case you're doing it the first time it's good the check the default values are at that addresses before doing any modification.
-* ```busybox devmem 0x1020f428 8``` - default 0x21 - main_write
-* ```busybox devmem 0x1020f42c 8``` - dafault 0x0F - power managament
-* ```busybox devmem 0x1020f430 8``` - dafault 0x00 - system functional
-
-
-To make a change you just write to the addresses and launch AVIN from the menu.
-
-**Examples**  
-  
-_Color bars_  
-  
-Shows the color bars in place of the blue screen  
-`busybox devmem 0x1020f42c 8 0x14 && busybox devmem 0x1020f430 8 0x11`  
-  
-  
-_Luma ramp_  
-  
-Shows a luma ramp in place of the blue screen  
-`busybox devmem 0x1020f42c 8 0x14 && busybox devmem 0x1020f430 8 0x12`  
-  
-  
-_Free-run mode_  
-  
-This will disable free-run mode and show only noise in place of the blue screen  
-`busybox devmem 0x1020f42c 8 0x0c && busybox devmem 0x1020f430 8 0x34`  
-  
-  
-
-_Video system autodetection_  
-  
-Disables all video systems autodetection(NTSC/PAL/SECAM). Could solve the problem some people are having when goggles display the DJI logo when signal is lost.  
-  
-`busybox devmem 0x1020f42c 8 0x07 && busybox devmem 0x1020f430 8 0x00`  
-  
-  
-**Datasheet**  
-  
-The datasheet contains all the registers information. From page 70 on registers are listed with a short description.
-Convert the bits to HEX: eg 00110100 -> 0x34   
-  
-  
-[ADV7280_7281_7282_7283_UG-637.pdf](https://github.com/fpv-wtf/margerine/files/8549104/ADV7280_7281_7282_7283_UG-637.pdf)
+**moved** -> [Known-Memory-Addresses/av-in-adv7280-i2c-table](https://github.com/fpv-wtf/wtfos/wiki/Known-Memory-Addresses#av-in-adv7280-i2c-table)
 
 ## Adjusting the Goggle Displays brightness
 Each display is on it's own i2c bus at address 0x34, the left being on bus 2, the right on bus 1
