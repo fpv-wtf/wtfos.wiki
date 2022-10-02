@@ -6,7 +6,6 @@ Third party packages are such that are not part of the open source WTOFS project
 Packages that people ask for, but are not part of the [official reposiotry](https://github.com/fpv-wtf/opkg-repo):
 
 * [30/60Mbit mode](https://github.com/funneld/djifpv_boost_bitrate) - be aware that users report having penetration/range issues with this package
-* [Auto recording](https://github.com/funneld/djifpv_auto_start_recording)
 
 ## Installation
 Here you can learn more about installing [third party packages](https://github.com/fpv-wtf/wtfos/wiki/Installing-third-party-packages).
