@@ -1,7 +1,8 @@
 ### Air Unit, Vista and FPV Goggles V1
 
 **Supported firmware versions**
-* V01.00.0606 - latest
+* V01.00.0606
+* V01.00.0608 - latest, required on air side for Runcam Wasp compatibility
 
 Older versions may or may not work. It is safe to simply upgrade to the latest firmware using DJI FPV Assistant 2.
 
@@ -25,6 +26,7 @@ Use DJI FPV Assistant 2, while in DIY mode, to downgrade to V01.01.0606.
 
 **Unsupported firmware versions for rooting**
 * V01.02.0015
+* V01.02.0060 - latest batches of V2 Goggles, Avata only firmware (can be flashed to the upper and lower versions only)
 * V01.03.0000 or newer - the Avata firmware
 
 There is currently no way to downgrade if you did not root prior to flashing to these versions.
