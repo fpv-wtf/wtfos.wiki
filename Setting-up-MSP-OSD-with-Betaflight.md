@@ -38,5 +38,8 @@
 ### Ardupilot and iNav fonts
 You can find Ardupilot and iNav fonts compiled by SNEAKY_FPV [here](https://drive.google.com/drive/folders/1buxrXqhU46AxE3fwaFDsMb97IiGLVa95).
 
+### Setup on other flight controller firmware:
+* [iNav](https://github.com/fpv-wtf/msp-osd#inav)
+
 ### Troubleshooting 
 [See here](https://github.com/fpv-wtf/margerine/wiki/Troubleshooting)
