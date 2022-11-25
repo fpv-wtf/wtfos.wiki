@@ -10,7 +10,7 @@ Older versions may or may not work. It is safe to simply upgrade to the latest f
 
 The following applies to rooting the V2 Goggles. While primarily tested on V01.00.0606, after rooting you may upgrade to newer versions and wtfos should mostly work. We'll update the status here as more testing is done.
 
-On V2 Goggles you _must_ check the firmware version via the Assistant or the DJI FPV Drone mode menus. The DJI Digital FPV System a.k.a. "DIY mode" menus lie and always show V01.01.0606 at most, despite the actual firmware installed.
+On V2 Goggles you _must_ check the firmware version via the Assistant or the DJI FPV Drone mode menus. The DJI Digital FPV System a.k.a. "DIY mode" menus lie and always show V01.00.0606 at most, despite the actual firmware installed.
 
 **Supported firmware versions for rooting**
 * V01.00.0606 - latest DIY mode firmware, recommended
@@ -22,7 +22,7 @@ On V2 Goggles you _must_ check the firmware version via the Assistant or the DJI
 **Downgradable firmware versions for rooting**
 * V01.02.0020
 
-Use DJI FPV Assistant 2, while in DIY mode, to downgrade to V01.01.0606.
+Use DJI FPV Assistant 2, while in DIY mode, to downgrade to V01.00.0606.
 
 **Unsupported firmware versions for rooting**
 * V01.02.0015
