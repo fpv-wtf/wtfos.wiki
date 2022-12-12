@@ -8,7 +8,7 @@ Older versions may or may not work. It is safe to simply upgrade to the latest f
 
 ### FPV Goggles V2
 
-The following applies to rooting the V2 Goggles. While primarily tested on V01.00.0606, after rooting you may upgrade to newer versions and wtfos should mostly work. We'll update the status here as more testing is done.
+The following applies to rooting the V2 Goggles. You will need to be on one of these versions in order to root. After doing so you may update your firmware via DJI Assistant prior to installing wtfos for Avata/O3 AU compatability.
 
 On V2 Goggles you _must_ check the firmware version via the Assistant or the DJI FPV Drone mode menus. The DJI Digital FPV System a.k.a. "DIY mode" menus lie and always show V01.00.0606 at most, despite the actual firmware installed.
 
@@ -19,17 +19,7 @@ On V2 Goggles you _must_ check the firmware version via the Assistant or the DJI
 
 \* known to work, but subtle issues may occur
 
-**Downgradable firmware versions for rooting**
-* V01.02.0020
-
-Use DJI FPV Assistant 2, while in DIY mode, to downgrade to V01.00.0606.
-
-**Unsupported firmware versions for rooting**
-* V01.02.0015
-* V01.02.0060 - latest batches of V2 Goggles, Avata only firmware (can be flashed to the versions above and below only)
-* V01.03.0000 or newer - the Avata firmware
-
-There is currently no way to downgrade if you did not root prior to flashing to these versions.
+All other versions can be downgraded to V01.00.0606 using [butter](https://github.com/fpv-wtf/butter). After rooting and prior to installing wtfos you may upgrade to the latest version using DJI Assistant.
 
 ### Goggles 2 & O3 AU
 
