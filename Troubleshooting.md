@@ -1,3 +1,15 @@
+## Installing wtfos after upgrading downgrades the firmware
+If you update to V01.04.0000 (or similar) after rooting and then proceed to install wtfos, sometimes you can get kicked back to V01.00.0606 and loose O3 AU support. This happens because sometimes Assistant will only flash the second slot. Use the following commands in the configurator CLI:
+
+```
+unrd slot_1.status_successful 0
+unrd slot_1.status_active 0
+unrd slot_2.status_active 1
+reboot
+```
+
+Then refresh the configurator. Health checks will come up saying slot 1 is corrupt. Press attempt fix, slot 1 will be re-flashed to the correct version.
+
 ## Switching between DIY and DJI FPV Drone modes from the CLI
 Sometimes you need to switch modes on the V2 goggles and may not able to do so through the menus for one reason or another.
 
