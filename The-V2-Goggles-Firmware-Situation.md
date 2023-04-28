@@ -1,6 +1,6 @@
 ## Activating
 
-Simply use DJI Assistant to activate your device. If required feel free to update to the latest version. You can always downgrade later.
+Simply use DJI Assistant/DJI Fly to activate your devices. If required feel free to update to the latest version. You can always downgrade later.
 
 ## Rooting
 
