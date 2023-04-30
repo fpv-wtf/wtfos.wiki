@@ -216,3 +216,14 @@ test_hal_storage -c "0 volume detach_pc"
 # Permanent method, until re enabled (change 0 to 1 to re enable)
 setprop persist.dji.storage.exportable 0
 ```
+
+# Testing and debbuging fan behavior
+Here's a few things you can poke at for troubleshooting if your V2 Goggles fan is misbehaving (eg. overheat reboots):
+
+- show the dji glasses process operations as it adjusts pwm: `logcat | grep gs_fan_adjust`
+- stop the dji glasses process: `setprop dji.glasses_wm150_service 0`
+- restart the dji glasses process: `setprop dji.glasses_wm150_service 1`
+- manually adjust the pwm (stop the glasses process before): `test_pwm 2 1000 $yourPercentHere 1 1`
+    replace $yourPercentHere with a number from 0-100
+
+So far we haven't identified any SW issues related to the fan, so most likely if you're having problems it's bad HW.
