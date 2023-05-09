@@ -1,3 +1,13 @@
+## msp-osd only working partially
+
+If you see any of the following issues:
+* msp-osd will not switch to HD mode even though you are using Betaflight 4.4 or newer
+* msp-osd will not pick up FC specific fonts stored on the SD card
+* msp-osd only shows the OSD on part of the screen
+* msp-osd only shows the upper left part of the OSD on screen
+
+You should check if your UART between the FC and VTX is wired up correctly in _both_ directions. These issues can result from only having the TX from the FC wired up to the RX on the VTX with the RX from the FC to the TX on the VTX disconnected. One way to check for this issue is to turn on the DJI Custom OSD option in the menus. You should see all OSD elements being drawn double on the screen. If you don't then the UART needs attention.
+
 ## Installing wtfos after upgrading downgrades the firmware
 If you update to V01.04.0000 (or similar) after rooting and then proceed to install wtfos, sometimes you can get kicked back to V01.00.0606 and loose O3 AU support. This happens because sometimes Assistant will only flash the second slot. Use the following commands in the configurator CLI:
 
