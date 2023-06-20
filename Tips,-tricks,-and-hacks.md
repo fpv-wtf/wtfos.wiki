@@ -1,5 +1,14 @@
 This page will have instructions for cool things to do with your DJI gear.
 
+## Dumping blackbox to sdcard
+```
+cd /blackbox/
+test_hal_storage -c "0 volume detach_pc"
+cp upgrade/signimgs/*.cfg.sig ./
+tar --exclude='upgrade' --exclude='wtfos/system.img' -zcvf /storage/sdcard0/debugdump.tgz .
+reboot
+```
+
 ## Flashing firmware on rooted devices via adb
 Obtain the appropriate Android firmware package file (extracted from DDD packages via dji-firmware-tools). Make sure you are able to connect to your device via `adb`.
 
