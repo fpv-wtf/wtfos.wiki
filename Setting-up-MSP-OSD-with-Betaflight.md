@@ -19,7 +19,7 @@
     - Install packages
         - MSP OSD
 
-5. Plug FC into usb, check that OSD is configured in BF:
+5. Plug FC into usb and setup OSD on the FC:
     - Follow the FC specific setup instructions here https://github.com/fpv-wtf/msp-osd#flight-controller-setup
 
 6. Confirm that everything is working:
