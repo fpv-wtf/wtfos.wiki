@@ -14,8 +14,9 @@
      
 3. Plug in air unit/lite to USB, power on
 4. Navigate to https://fpv.wtf
-    - Run install wftos
-    - Install Packages
+    - Click Root, follow prompts.
+    - Run install wftos, follow prompts.
+    - Install packages
         - MSP OSD
 
 5. Plug FC into usb, check that OSD is configured in BF:
